@@ -1,0 +1,3 @@
+-Huong dan cài ðat chýõng trinh Quan ly giu xe: Su dung file setup
++ Vào ðuong dan: QuanLy_GiuXe\Express\DVD-5\DiskImages\DISK1\setup.exe cài ðat chýõng trinh
++ Vào CSDL SQL Server 2008 tao databate tên: QL_GiuXe, import csdl tu file csdl.sql

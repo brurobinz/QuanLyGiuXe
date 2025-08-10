@@ -1,0 +1,380 @@
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.dll
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.dll
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.pdb
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.dll
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.dll
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.dll
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.dll
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.pdb
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.F_doimk.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.cache
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.compiled
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.compiled
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.F_doimk.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.compiled
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_BangChamCong.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_CaiDatCamera.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.dll
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.dll
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\DataAccess.pdb
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_BangChamCong.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_CaiDatCamera.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_InTheXe.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.F_doimk.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.cache
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\RdlCompile.compiled
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_BangChamCong.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_CaiDatCamera.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_InTheXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DoiMatKhau.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 3\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 3\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 3\QuanLyGiuXe\QuanLyGiuXe\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 3\QuanLyGiuXe\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 3\QuanLyGiuXe\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 3\QuanLyGiuXe\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\BusinessLogic.dll
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\DataAccess.dll
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\bin\Debug\DataAccess.pdb
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_BangChamCong.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_CaiDatCamera.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_InTheXe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DoiMatKhau.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\RdlCompile.cache
+C:\Users\Jame Moriarty\Desktop\QuanLyGiuXe Final\QL_GiuXe\obj\Debug\RdlCompile.compiled
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_BangChamCong.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_CaiDatCamera.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_InTheXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DoiMatKhau.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\RdlCompile.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\RdlCompile.compiled
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\BusinessLogic.dll
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\DataAccess.dll
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\Microsoft.QualityTools.Testing.Fakes.dll
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+G:\QuanLyGiuXe Final 4\QL_GiuXe\bin\Debug\DataAccess.pdb
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.csprojResolveAssemblyReference.cache
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_BangChamCong.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_CaiDatCamera.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_InTheXe.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DoiMatKhau.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.Cache
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\RdlCompile.cache
+G:\QuanLyGiuXe Final 4\QL_GiuXe\obj\Debug\RdlCompile.compiled
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_BangChamCong.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_CaiDatCamera.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DangNhap.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_InTheXe.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_LoaiXe.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_Main.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhanVien.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_NhomNguoiDung.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_The.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeDoanhThu.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeXeRaVao.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeChamCong.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_ThongKeThe.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemTheoThe.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_TimKiemThongTinGuiXe.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeRa.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_XeVao.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.frm_DoiMatKhau.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.Properties.Resources.resources
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.GenerateResource.cache
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.exe
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\QL_GiuXe.exe.config
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\QL_GiuXe.exe
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\QL_GiuXe.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\BusinessLogic.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\DataAccess.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\DevComponents.DotNetBar2.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\EnvDTE.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\stdole.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\BusinessLogic.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\DataAccess.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\obj\Debug\QL_GiuXe.csproj.Up2Date
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\AForge.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\AForge.Video.DirectShow.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\AForge.Video.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\AForge.xml
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\AForge.Video.xml
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\QL_GiuXe\bin\Debug\AForge.Video.DirectShow.xml

@@ -1,0 +1,117 @@
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.dll
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.pdb
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.dll
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.pdb
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.dll
+E:\HK Hè - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.pdb
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.dll
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.pdb
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.dll
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.pdb
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.dll
+C:\Users\nguyen\Desktop\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Tuan 5\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.pdb
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.dll
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\DataAccess.pdb
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.dll
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\bin\Debug\BusinessLogic.pdb
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.dll
+E:\QuanLyGiuXe Final\QuanLyGiuXe\QuanLyGiuXe\DataAccess\obj\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\DataAccess\bin\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\DataAccess\bin\Debug\DataAccess.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\DataAccess\bin\Debug\BusinessLogic.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\DataAccess\bin\Debug\BusinessLogic.pdb
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\DataAccess\obj\Debug\DataAccess.dll
+E:\HK He - 2014-2015-Thuc Tap\QuanLyGiuXe\QuanLyGiuXe Final 4\DataAccess\obj\Debug\DataAccess.pdb
+G:\QuanLyGiuXe Final 4\DataAccess\bin\Debug\DataAccess.dll
+G:\QuanLyGiuXe Final 4\DataAccess\bin\Debug\DataAccess.pdb
+G:\QuanLyGiuXe Final 4\DataAccess\bin\Debug\BusinessLogic.dll
+G:\QuanLyGiuXe Final 4\DataAccess\bin\Debug\BusinessLogic.pdb
+G:\QuanLyGiuXe Final 4\DataAccess\obj\Debug\DataAccess.csprojResolveAssemblyReference.cache
+G:\QuanLyGiuXe Final 4\DataAccess\obj\Debug\DataAccess.dll
+G:\QuanLyGiuXe Final 4\DataAccess\obj\Debug\DataAccess.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\DataAccess.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\DataAccess.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\BusinessLogic.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\BusinessLogic.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\obj\Debug\DataAccess.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\obj\Debug\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\obj\Debug\DataAccess.csproj.Up2Date
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\obj\Debug\DataAccess.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\obj\Debug\DataAccess.pdb
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\EnvDTE.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\stdole.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ADMIN\Downloads\QuanLyGiuXe\QuanLyGiuXe\Chuong_Trinh_QuanLyGiuXe Final\DataAccess\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
